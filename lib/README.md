@@ -4,6 +4,7 @@ Reactive, encrypted browser storage for Vue — built on the Composition API, un
 
 **Live demo:** https://ysndmr.github.io/vue-local-vault/
 **Source:** https://github.com/ysndmr/vue-local-vault
+**Also available for:** [Angular](https://github.com/ysndmr/ngx-local-vault) ([npm](https://www.npmjs.com/package/ngx-local-vault) · [demo](https://ysndmr.github.io/ngx-local-vault/)) · [React](https://github.com/ysndmr/react-local-vault) ([npm](https://www.npmjs.com/package/react-local-vault) · [demo](https://ysndmr.github.io/react-local-vault/))
 
 ## Install
 

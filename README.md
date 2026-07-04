@@ -2,6 +2,8 @@
 
 Reactive, encrypted browser storage for Vue — built on the Composition API, under 2KB gzipped, zero runtime dependencies.
 
+**Also available for:** [Angular](https://github.com/ysndmr/ngx-local-vault) ([npm](https://www.npmjs.com/package/ngx-local-vault) · [demo](https://ysndmr.github.io/ngx-local-vault/)) · [React](https://github.com/ysndmr/react-local-vault) ([npm](https://www.npmjs.com/package/react-local-vault) · [demo](https://ysndmr.github.io/react-local-vault/))
+
 Most storage wrappers give you a getter/setter pair and leave persistence, encryption, and expiry as an exercise for the consumer. `vue-local-vault` collapses all three into a single composable: `useVault()` returns a real `Ref<T>` — read it, write it, and the library takes care of encrypting the payload, syncing it to `localStorage` or `sessionStorage`, and expiring it on a TTL.
 
 - **Composable-native** — `useVault()` returns a real `Ref<T>`, no wrapper API to learn
